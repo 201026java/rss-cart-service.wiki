@@ -4,4 +4,10 @@
 * If you are running windows Docker Desktop is your quickest option.
 * Enable Kubernetes on Docker Desktop in settings.
 * Install Helm on your machine if you are using Windows. This will allow for the quick installation of the nginx-ingress. [Helm](https://helm.sh/docs/intro/install/) [nginx-ingress](https://github.com/kubernetes/ingress-nginx)
-* Once you have the nginx-ingress in your Kubernetes services use `kubctl apply -f rss-cart-setup.yaml` to deploy thi
+* Once you have the nginx-ingress in your Kubernetes services use `kubctl apply -f rss-cart-setup.yaml` to deploy this service
+
+
+# Viewing Changes Locally for Testing
+* you must have a Dockerhub account. Use `docker build -t yourdockerhub/rss-cart-service .` to build the Docker image and push that image to your Dockerhub.
+* change the image target in the rss-cart-setup.yaml in the deployment section to use the image from your Dockerhub that you just pushed.
+* use `kubctl apply -f rss-cart-setup.yaml` to redeploy your new image.
