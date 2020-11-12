@@ -8,6 +8,6 @@
 
 
 # Viewing Changes Locally for Testing
-* you must have a Dockerhub account. Use `docker build -t yourdockerhub/rss-cart-service .` to build the Docker image and push that image to your Dockerhub.
-* change the image target in the rss-cart-setup.yaml in the deployment section to use the image from your Dockerhub that you just pushed.
-* use `kubctl apply -f rss-cart-setup.yaml` to redeploy your new image.
+* You must have a Dockerhub account. Use `docker build -t yourdockerhub/rss-cart-service .` to build the Docker image and push that image to your Dockerhub.
+* Change the image target in the rss-cart-setup.yaml in the deployment section to use the image from your Dockerhub that you just pushed.
+* Use `kubctl apply -f rss-cart-setup.yaml` to redeploy your new image.
